@@ -1,0 +1,6 @@
+{
+  "name": "সিরাজগঞ্জ বাজার (Sirajganj Haat) - সিরাজগঞ্জ সদর অনলাইন কেনাবেচা",
+  "description": "সিরাজগঞ্জ সদর উপজেলার স্থানীয় কেনাবেচার বিশ্বস্ত অনলাইন মার্কেটপ্লেস। পণ্য আপলোড, সরাসরি চ্যাট/কল, লোকেশন ফিল্টার এবং সেলার রেটিং সিস্টেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
